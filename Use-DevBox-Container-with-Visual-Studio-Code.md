@@ -58,6 +58,6 @@ This setting maps the source code on MBP into the container.  I edit the source 
 
 1. In Visual Studio Code, type F1 or Cmd-Shift-P to open the command prompt and type "Remote-SSH: Connect to...".  Choose the hostname `docker`, as listed in the above `~/.ssh/config` file section. Visual Studio Code would open a new window, which connects to the container via SSH.
 
-1. In Visual Studio Code, type Ctrl-Shift-` to open the Terminal window, where you can type commands like `git status` to check the clone of your Git project residing on the MBP and mapped into the container.
+1. In Visual Studio Code, type Ctrl-Shift-`` to open the Terminal window, where you can type commands like `git status` to check the clone of your Git project residing on the MBP and mapped into the container.
 
 1. In Visual Studio Code, type Cmd-O to open a directory or file residing on the MBP and mapped into the container.
