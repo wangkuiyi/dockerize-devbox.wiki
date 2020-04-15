@@ -44,7 +44,7 @@ This setting maps the source code on MBP into the container.  I edit the source 
 
 1. On iMac, I need to install and open the Visual Studio Code.
 
-1. If you have not installed the Remove Development extension, install it from the Extension Marketplace.  You might want to check this [guide](https://code.visualstudio.com/docs/editor/extension-gallery).
+1. If you have not installed the Remote Development extension, install it from the Extension Marketplace.  You might want to check this [guide](https://code.visualstudio.com/docs/editor/extension-gallery).
 
 1. In Visual Studio Code, open and edit your `~/.ssh/config` file and add the following section.
    ```text
