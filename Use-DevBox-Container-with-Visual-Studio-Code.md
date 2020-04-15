@@ -4,13 +4,13 @@ Consider that I have two computers, an MacBook Pro (MBP) from the company I work
 
 ## The Solution
 
-With DevBox, I can run a Docker container on MBP and Visual Studio Code on iMac.  The Remote Development extension of Visual Studio Code can SSH into the container on MBP from the iMac.  I can enjoy all compiler, linter, pre-commit hooks installed in the container.
+With DevBox, I can run a Docker container on MBP and Visual Studio Code on iMac.  The Remote Development extension of Visual Studio Code can SSH into the Docker container on MBP from the iMac.  I can enjoy all compiler, linter, pre-commit hooks installed in the container.
 
-In the above setting, the source code resides on MBP and mapped into the container.  I edit the source code from Visual Studio Code running on the iMac.
+This setting maps the source code on MBP into the container.  I edit the source code from Visual Studio Code running on the iMac.
 
 ## The Tutorial
 
-1. On MBP, check out the source code, if not yet, into an arbitrary directory, say, `~/work`.
+1. On MBP, check out the source code into an arbitrary directory, say, `~/work`.
 
 1. On MBP, enable the SSH service following this [guide](https://support.apple.com/zh-cn/guide/mac-help/mchlp1066/mac).
 
@@ -40,7 +40,7 @@ In the above setting, the source code resides on MBP and mapped into the contain
    ```bash
    ssh a@192.168.1.8 -p 2222
    ```
-   My MBP has the IP address 192.168.1.8. Replace it by yours.
+   My MBP has the IP address 192.168.1.8. You might want to use yours.
 
 1. On iMac, I need to install and open the Visual Studio Code.
 
@@ -56,6 +56,6 @@ In the above setting, the source code resides on MBP and mapped into the contain
    ```
    Again, 192.168.1.8 is the IP address of my MBP.  You might want to use yours.
 
-1. In Visual Studio Code, type F1 or Cmd-Shift-P  to open the command prompt and type "Remote-SSH: Connect to...".  Choose the host name `docker`, as listed in the above `~/.ssh/config` file section.  This should make the Visual Studio Code open a new windows, which connects to the container via SSH.
+1. In Visual Studio Code, type F1 or Cmd-Shift-P to open the command prompt and type "Remote-SSH: Connect to...".  Choose the hostname `docker`, as listed in the above `~/.ssh/config` file section. Visual Studio Code would open a new window, which connects to the container via SSH.
 
 1. Type Ctrl-Shift-` to open the Terminal window in Visual Studio Code, you should be in the container.
